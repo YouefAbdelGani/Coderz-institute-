@@ -1,0 +1,109 @@
+:root {
+  --pagebackground: #f8fafc;
+  --columnbackground: #f1f5f9;
+  --cardbackground: #ffffff;
+  --headings: #0f172a;
+  --description: #64748b;
+  --borders: #cbd5e1;
+}
+
+body {
+  background-color: var(--pagebackground);
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 12px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin: 0 0 24px;
+  color: var(--headings);
+}
+
+.board {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 0 auto;
+  max-width: 1100px;
+}
+
+.column {
+  flex: 1 1 260px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  background-color: var(--columnbackground);
+  border: 1px solid var(--borders);
+}
+
+.columnhead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.columnhead h2 {
+  margin: 0;
+  color: var(--headings);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background-color: var(--cardbackground);
+  border: 1px solid var(--borders);
+  padding: 12px;
+  border-radius: 12px;
+}
+
+.card h3 {
+  margin: 0;
+  color: var(--headings);
+}
+
+.card p {
+  color: var(--description);
+  margin: 0;
+}
+
+.start {
+  --tone-bg: #dbeafe;
+  --tone-text: #1d4ed8;
+}
+
+.progress {
+  --tone-bg: #fef3c7;
+  --tone-text: #92400e;
+}
+
+.done {
+  --tone-bg: #dcfce7;
+  --tone-text: #166534;
+}
+
+.count,
+.tag {
+  background: var(--tone-bg);
+  color: var(--tone-text);
+}
+
+.count {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 32px;
+  width: 32px;
+  border-radius: 50%;
+}
+
+.tag {
+  font-weight: bold;
+  border-radius: 12px;
+  align-self: flex-start;
+  padding: 12px;
+}
